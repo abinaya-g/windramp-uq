@@ -16,3 +16,7 @@ The data are not included in this repository.
 ## Usage
 
 Open the notebook in Google Colab or Jupyter and run the cells in order.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
